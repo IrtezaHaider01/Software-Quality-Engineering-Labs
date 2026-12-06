@@ -1,0 +1,43 @@
+==================================================
+Lab 05 - Synchronization & Waits Results
+Student Name: Irteza Haider
+Registration ID: BSE-24F-654
+==================================================
+
+--- Task 01: lab05_exercise_01.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 05 - Exercise 1
+------------------------------
+Button text: Will enable 5 seconds
+
+--- Task 02: lab05_exercise_02.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 05 - Exercise 2
+------------------------------
+Button clicked after it became clickable.
+Color change element visible: Color Change
+
+--- Task 03: lab05_task_01.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 05 - Task 1
+------------------------------
+Button 1 (Will enable 5 seconds) is clickable now
+Button 1 clicked
+Button 2 (Visible After 5 Seconds) is visible now
+Button 2 clicked
+Color change button is visible: Color Change
+
+--- Task 04: lab05_task_02.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 05 - Task 2
+------------------------------
+Implicit wait time: 5.04 seconds
+Explicit wait time: 5.02 seconds
+------------------------------
+Comparison:
+Implicit wait is set one time and works for all find_element calls.
+Explicit wait waits for one specific condition (like visible or clickable).

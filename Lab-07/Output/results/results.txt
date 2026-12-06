@@ -1,0 +1,36 @@
+==================================================
+Lab 07 - Form Validation & Negative Testing Results
+Student Name: Irteza Haider
+Registration ID: BSE-24F-654
+==================================================
+
+--- Task 01: Lab07_Task19_required_fields_empty.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 07 - Task 19
+------------------------------
+firstName: valid = False
+Validation message: Please fill out this field.
+lastName: valid = False
+Validation message: Please fill out this field.
+userNumber: valid = False
+Validation message: Please fill out this field.
+Evidence saved: task19_required_fields.png
+
+--- Task 02: Lab07_Task20_phone_number_validation.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 07 - Task 20
+------------------------------
+Entered value: abc123xyz
+Value accepted by field: abc123xyz
+OBSERVATION: Alphabetical characters were not blocked by the field.
+Evidence saved: task20_phone_validation.png
+
+--- Task 03: Lab07_Task21_password_confirmation_template.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 07 - Task 21
+------------------------------
+Template script ready for registration form URL (https://example.com/register).
+Verifies mismatched passwords ("Password123" vs "Different123"), checks validation message, and saves task21_password_mismatch.png.

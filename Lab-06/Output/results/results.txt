@@ -1,0 +1,33 @@
+==================================================
+Lab 06 - Screenshots & Failure Evidence Results
+Student Name: Irteza Haider
+Registration ID: BSE-24F-654
+==================================================
+
+--- Task 01: Lab06_Task16_three_website_screenshots.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 06 - Task 16
+------------------------------
+Screenshot saved: wikipedia_screenshot.png
+Screenshot saved: python_screenshot.png
+Screenshot saved: github_screenshot.png
+
+--- Task 02: Lab06_Task17_header_screenshot.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 06 - Task 17
+------------------------------
+Header screenshot saved: website_header.png
+
+--- Task 03: Lab06_Task18_timestamped_screenshot_on_failure.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 06 - Task 18
+------------------------------
+test_google_title (__main__.WebsiteTests) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 4.120s
+
+OK

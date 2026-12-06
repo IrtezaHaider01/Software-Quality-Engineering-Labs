@@ -1,0 +1,45 @@
+==================================================
+Lab 04 - Alerts & Dialog Handling Results
+Student Name: Irteza Haider
+Registration ID: BSE-24F-654
+==================================================
+
+--- Task 01: lab04_exercise_01.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 04 - Exercise 1
+------------------------------
+Alert text: You clicked a button
+Alert accepted.
+
+--- Task 02: lab04_exercise_02.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 04 - Exercise 2
+------------------------------
+Confirm text: Do you confirm action?
+Page result: You selected Cancel
+
+--- Task 03: lab04_exercise_03.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 04 - Exercise 3
+------------------------------
+Prompt message: Please enter your name
+Prompt response: You entered Irteza Haider
+Name appears in the response text
+
+--- Task 04: lab04_task.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 04 - Lab Task
+------------------------------
+Simple alert text: You clicked a button
+Simple alert accepted.
+------------------------------
+Confirm text: Do you confirm action?
+Confirm result on page: You selected Cancel
+------------------------------
+Prompt message: Please enter your name
+Prompt response on page: You entered Irteza Haider
+Name appears in the response text

@@ -1,0 +1,49 @@
+==================================================
+Lab 03 - Form Controls & Interactions Results
+Student Name: Irteza Haider
+Registration ID: BSE-24F-654
+==================================================
+
+--- Task 01: lab03_exercise_03.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 03 - Exercise 3
+------------------------------
+First name: Irteza
+Last name: Haider
+Email: irtezahaider@example.com
+Gender selected: True
+Mobile: 3001234567
+
+--- Task 02: lab03_exercise_04.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 03 - Exercise 4
+------------------------------
+Initial state: False
+State after first click: True
+State after second click: False
+Checkbox returned to its original state
+
+--- Task 03: lab03_exercise_05.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 03 - Exercise 5
+------------------------------
+After selecting Male:
+Male selected: True
+Female selected: False
+Other selected: False
+After selecting Female:
+Male selected: False
+Female selected: True
+Other selected: False
+
+--- Task 04: lab03_exercise_06.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 03 - Exercise 6
+------------------------------
+Selected by text: Option 1
+Selected by index: Option 2
+Selected by value: Option 1

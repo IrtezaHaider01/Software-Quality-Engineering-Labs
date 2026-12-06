@@ -1,0 +1,38 @@
+==================================================
+Lab 02 - Web Element Locators Results
+Student Name: Irteza Haider
+Registration ID: BSE-24F-654
+==================================================
+
+--- Task 01: lab02_exercise_03.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 02 - Exercise 3
+------------------------------
+Total links found: 355
+
+--- Task 02: lab02_exercise_04.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 02 - Exercise 4
+------------------------------
+Username field found using ID
+Username field found using NAME
+Username field found using CSS Selector
+Username field found using XPath
+
+--- Task 03: lab02_exercise_05.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 02 - Exercise 5
+------------------------------
+Total text inputs found: 2
+Input id: fname
+Input id: lname
+
+--- Task 04: lab02_exercise_06.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 02 - Exercise 6
+------------------------------
+Text of 2nd td in 3rd tr: Jason

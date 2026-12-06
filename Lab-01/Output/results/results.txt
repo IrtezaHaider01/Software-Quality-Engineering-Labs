@@ -1,0 +1,49 @@
+==================================================
+Lab 01 - Browser Automation & Navigation Results
+Student Name: Irteza Haider
+Registration ID: BSE-24F-654
+==================================================
+
+--- Task 01: lab01_exercise_03.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 01 - Exercise 3
+------------------------------
+Website 1 title: Google
+Website 1 url: https://www.google.com/
+Website 2 title: GitHub · Change is constant. GitHub keeps you ahead. · GitHub
+Website 2 url: https://github.com/
+Website 3 title: Selenium
+Website 3 url: https://www.selenium.dev/
+After back twice: Google
+After forward once: GitHub · Change is constant. GitHub keeps you ahead. · GitHub
+
+--- Task 02: lab01_exercise_04.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 01 - Exercise 4
+------------------------------
+Title after back twice: Google
+Title after forward once: GitHub · Change is constant. GitHub keeps you ahead. · GitHub
+
+--- Task 03: lab01_exercise_05.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 01 - Exercise 5
+------------------------------
+Title before refresh: Selenium
+Title after refresh: Selenium
+Title is same before and after refresh
+
+--- Task 04: lab01_exercise_06.py ---
+Name: Irteza Haider
+ID: BSE-24F-654
+Lab 01 - Exercise 6
+------------------------------
+First website title: Google
+First website url: https://www.google.com/
+Second website title: GitHub · Change is constant. GitHub keeps you ahead. · GitHub
+Second website url: https://github.com/
+Title after back: Google
+Title after forward: GitHub · Change is constant. GitHub keeps you ahead. · GitHub
+Title after refresh: GitHub · Change is constant. GitHub keeps you ahead. · GitHub
